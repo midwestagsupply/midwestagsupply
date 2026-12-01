@@ -1,13 +1,399 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="robots" content="noindex">
-  <title>Midwest Ag Supply</title>
-  <meta http-equiv="refresh" content="0; url=https://www.midwestcommodity.com/">
-  <script>window.location.replace("https://www.midwestcommodity.com/");</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Midwest Ag Supply | Crop protection, Baldwin, Wisconsin</title>
+<meta name="description" content="Midwest Ag Supply sells seed, herbicides, fungicides, insecticides, seed treatments, adjuvants and fertilizer from Baldwin, Wisconsin. Call (715) 377-3203.">
+<link rel="icon" href="assets/logo-midwestagsupply.png">
+<link rel="canonical" href="https://www.midwestagsupply.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+/* Midwest Ag Supply -- one-page site. Fonts: Inter (text) and Roboto
+   Condensed (headings), from Google Fonts. */
+:root{
+  color-scheme:light;
+  --font:"Inter","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  --display:"Roboto Condensed","DejaVu Sans Condensed","Arial Narrow",Arial,sans-serif;
+  --ink:#111111;--paper:#ffffff;--bg:#f2f2f2;--grey:#3a3a3a;
+  --line:#c8c8c8;--line-lt:#e4e4e4;--yellow:#f5cf4e;
+  /* Midwest Ag Supply's colour comes out of its logo's leaf (#24b052, the same
+     leaf as Midwest Commodity's mark), darkened to 7:1 so it can carry text and
+     the Call button. */
+  --brand:#15662f;--brand-dk:#105025;--brand-lt:#cfe0d5;
+  --mc:#15662f;--bg-maroon:#82313a;
+  --radius:8px;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%;font-size:19px}
+@media(min-width:1024px){html{font-size:20px}}
+*,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.45;font-size:1.05rem;font-weight:500}
+a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+a:focus-visible,.call:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+@media(min-width:681px){.wrap{padding-left:max(22px,env(safe-area-inset-left));padding-right:max(22px,env(safe-area-inset-right))}}
+.nb{white-space:nowrap}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:9}
+.skip:focus{left:0}
+
+/* Masthead: the company's own logo. */
+.logo{line-height:0}
+.logo .mark{display:block;width:clamp(220px,46vw,300px);height:auto}
+header{background:var(--paper);border-bottom:3px solid var(--ink);text-align:center}
+header .wrap{display:flex;flex-direction:column;align-items:center;padding-top:26px;padding-bottom:20px}
+.wm{display:inline-flex;flex-direction:column;align-items:center;line-height:1}
+.wm1{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(2.1rem,7vw,3.6rem);line-height:.92;letter-spacing:.005em}
+.wmrule{display:block;width:100%;height:clamp(3px,.55vw,5px);background:var(--brand);margin:clamp(4px,.6vw,6px) 0 clamp(3px,.45vw,5px)}
+.wm2{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(.8rem,2.6vw,1.34rem);letter-spacing:.32em;margin-right:-.32em}
+.tag{margin-top:clamp(12px,1.4vw,18px);color:var(--grey);font-size:clamp(.9rem,.85rem + .2vw,1rem);text-wrap:balance}
+.tag .town{display:block;color:var(--ink);font-weight:600}
+nav{margin-top:16px;display:flex;gap:6px 22px;flex-wrap:wrap;justify-content:center;font-size:.95rem}
+nav a{padding:6px 2px}
+
+/* The call block: the one action this site exists to produce. */
+.top{background:var(--paper);border-bottom:1px solid var(--line);padding:24px 0 28px}
+.call{display:block;max-width:34rem;margin:0 auto;text-align:center;background:var(--brand);color:#fff;font-weight:800;
+  font-size:clamp(1.05rem,.98rem + .35vw,1.2rem);padding:14px 20px;text-decoration:none;border:2px solid var(--ink);border-radius:var(--radius);text-wrap:balance}
+.call:hover{background:var(--brand-dk)}
+.call .nb{font-variant-numeric:normal}
+.alt{max-width:34rem;margin:12px auto 0;text-align:center;color:var(--grey);font-size:1rem;line-height:1.6}
+.alt a{white-space:nowrap}
+
+section{padding:36px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(1.6rem,1.4rem + .95vw,2.05rem);line-height:1.15;margin-bottom:6px;text-wrap:balance}
+.intro{color:var(--grey);max-width:44em;margin-bottom:20px;font-size:clamp(1.08rem,1.02rem + .35vw,1.24rem);text-wrap:pretty}
+
+/* What we carry: the memorable element. Set as a yard board -- each
+   category name in the wordmark face, big, with a plain line under it. */
+.board{border-top:3px solid var(--ink);display:grid;grid-template-columns:1fr}
+.item{padding:16px 0 15px;border-bottom:1px solid var(--line)}
+.item h3{font-family:var(--display);font-weight:700;font-size:clamp(1.7rem,1.3rem + 1.8vw,2.6rem);line-height:1;letter-spacing:.005em}
+.item p{color:var(--grey);margin-top:6px;font-size:clamp(1.02rem,.98rem + .25vw,1.14rem);max-width:34em}
+@media(min-width:760px){
+  .board{grid-template-columns:1fr 1fr;column-gap:40px}
+}
+/* The section heading uses the same face as the items under it, a step larger. */
+#carry h2{font-family:var(--display);font-weight:700;font-size:clamp(2.1rem,1.6rem + 2.2vw,3.2rem);line-height:1;letter-spacing:.005em;margin-bottom:10px}
+.boardnote{margin-top:18px;background:var(--yellow);border:2px solid var(--ink);border-radius:var(--radius);padding:14px 18px;font-weight:700;font-size:clamp(1.02rem,.98rem + .3vw,1.16rem)}
+
+.about p{max-width:44em;color:var(--grey);margin-bottom:12px;font-size:clamp(1.06rem,1rem + .3vw,1.2rem);text-wrap:pretty}
+.about p strong{color:var(--ink)}
+.about p a{text-decoration:none}
+.about p a:hover{text-decoration:underline}
+
+/* Contact */
+.cgrid{display:grid;grid-template-columns:1fr;gap:26px}
+@media(min-width:681px){.cgrid{grid-template-columns:1fr 1fr;gap:40px}}
+.ways{border-top:2px solid var(--ink)}
+.way{display:block;padding:14px 0;border-bottom:1px solid var(--line-lt);text-decoration:none}
+.way:hover .way-t{text-decoration:underline;text-underline-offset:3px}
+.way-t{display:block;font-weight:700;font-size:clamp(1.08rem,1rem + .4vw,1.26rem)}
+.way-s{display:block;color:var(--grey);font-weight:500;font-size:1rem;overflow-wrap:anywhere}
+.way.primary{border-top:0}
+.way.primary .way-t{color:var(--brand)}
+.addr{font-size:clamp(1.08rem,1rem + .4vw,1.24rem);line-height:1.55}
+.cbh{font-size:1.15rem;margin-bottom:8px}
+.cblock p{color:var(--grey);margin-top:12px}
+.cblock .deliv-h{margin-top:22px}
+.cblock p.deliv{margin-top:4px;font-size:clamp(1.02rem,.98rem + .3vw,1.14rem)}
+.cblock p.deliv strong{color:var(--ink)}
+
+/* Family of companies. Each company's rule is drawn in that company's
+   own colour, the same way the sister sites mark each other. */
+.fam{display:grid;grid-template-columns:1fr;gap:0;border-top:2px solid var(--ink)}
+@media(min-width:600px){.fam{grid-template-columns:repeat(3,1fr);column-gap:30px;border-top:0}}
+.co{display:block;text-decoration:none;padding:18px 0;border-bottom:1px solid var(--line-lt)}
+@media(min-width:600px){.co{border-bottom:0;border-top:2px solid var(--ink)}}
+.co-n{display:inline-block;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(1.3rem,1.1rem + .7vw,1.6rem);line-height:1;padding-bottom:6px;border-bottom:4px solid var(--c,var(--ink))}
+.co-d{display:block;color:var(--grey);font-weight:500;margin-top:10px;font-size:1.02rem}
+.co-u{display:block;margin-top:6px;font-weight:700;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.co:hover .co-n{color:var(--c,var(--ink))}
+.farms{margin-top:18px;color:var(--grey);max-width:44em}
+
+
+/* Company logos. Each sits in a fixed-height box so the three cards line up
+   whatever shape each mark is. */
+.co-logo{display:block;height:72px;width:auto;max-width:100%;object-fit:contain;object-position:left center}
+.co:hover .co-u{text-decoration-thickness:2px}
+.farms{margin-top:24px;color:var(--grey)}
+.farmlogos{display:flex;flex-wrap:wrap;align-items:center;gap:18px 40px;margin-top:12px}
+.farm-logo{display:block;height:64px;width:auto;max-width:100%;object-fit:contain}
+.farm-logo.wide{height:32px}
+.loc{margin-top:22px}
+.loc-h{font-size:clamp(1.15rem,1.05rem + .4vw,1.35rem);display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px}
+.loc-a{font-size:.95rem;font-weight:500;color:var(--grey)}
+.co-logo.wide{height:auto;width:100%;max-width:300px;margin:20px 0 18px}
+div.co .co-d{margin-top:10px}
+/* Centred cards; a row with fewer than three businesses centres itself. */
+.co{text-align:center}
+.co .co-logo{margin-left:auto;margin-right:auto;object-position:center}
+.co-d{margin-left:auto;margin-right:auto;max-width:24em}
+@media(min-width:600px){
+  .fam{display:flex;flex-wrap:wrap;justify-content:center;column-gap:30px}
+  .fam .co{flex:0 1 calc((100% - 60px)/3)}
+}
+/* One solid rule across each location row instead of one per card. */
+@media(min-width:600px){
+  .fam{border-top:2px solid var(--ink)}
+  .fam .co{border-top:0}
+}
+/* The Baldwin row sits on the whole photo of the Baldwin yard, sky to
+   gravel. The businesses sit on the gravel at the bottom, with no panel
+   behind them: the light gravel is what keeps the black logos and text
+   readable, and a soft white halo helps where they cross the bins. */
+.fam.photo{background-size:cover;background-position:center bottom;background-repeat:no-repeat;
+  border-radius:0 0 var(--radius) var(--radius);gap:6px;
+  padding:clamp(180px,48vw,260px) 12px 18px}
+.fam.photo .co{background:none;border:0;padding:10px 8px}
+.fam.photo .co-logo{filter:drop-shadow(0 0 3px rgba(255,255,255,.95)) drop-shadow(0 0 8px rgba(255,255,255,.7))}
+.fam.photo .co-d,.fam.photo .co-u{color:var(--ink);font-weight:600;
+  text-shadow:0 0 3px #fff,0 0 6px #fff,0 0 12px rgba(255,255,255,.9)}
+@media(min-width:600px){
+  .fam.photo{aspect-ratio:3/2;align-content:flex-end;align-items:flex-end;padding:24px 24px 3%}
+  .fam.photo .co{flex:0 1 320px}
+  .fam.photo{column-gap:clamp(60px,12vw,180px)}
+}
+.fam.photo{row-gap:22px}
+/* The Wheeler row sits on the sunrise photo from the top of the Wheeler tower. The dark
+   logos need light sky behind them, and the tower stands in the middle of
+   the picture, so the businesses are arranged around it rather than on it.
+   Phone: the photo sits at the bottom of the row and the sky above it is
+   continued in the photo's own top-edge colour, so the businesses stack in
+   "sky" and the tower shows beneath them.
+   Computer: the top of the photo. Beskar Partners left of the tower; Bes Bean
+   and Badger Grain side by side to its right. */
+.fam.photo.wheeler{
+  background-color:#b9bcc8;
+  --ph:calc((100vw - 32px) * 2 / 3);
+  background-image:linear-gradient(rgba(185,188,200,1),rgba(185,188,200,0)),var(--wh),linear-gradient(#b9bcc8,#b9bcc8);
+  background-size:100% 110px,100% auto,100% 100%;
+  background-position:0 calc(100% - var(--ph) + 106px),center bottom,0 0;background-repeat:no-repeat;
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  padding:16px 12px calc(var(--ph) * .9)}
+.fam.photo.wheeler .co{flex:none;width:100%;max-width:340px}
+.fam.photo.wheeler .co:nth-child(3){order:-2}
+.fam.photo.wheeler .co:nth-child(2){order:-1}
+/* Phone: smaller logos and text so the photo gets more of the space. */
+@media(max-width:599px){
+  .fam.photo.wheeler{gap:0;padding-top:10px}
+  .fam.photo.wheeler .co{padding:6px 8px}
+  .fam.photo.wheeler .co-logo{height:48px}
+  .fam.photo.wheeler .co-logo.wide{height:auto;width:72%;margin:8px auto 6px}
+  .fam.photo.wheeler .co-d{font-size:.8rem;margin-top:4px;line-height:1.35}
+  .fam.photo.wheeler .co-u{font-size:.8rem;margin-top:2px}
+}
+.fam.photo.wheeler .co-logo{filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 6px #fff) drop-shadow(0 0 14px rgba(255,255,255,.85))}
+.fam.photo.wheeler .co-d,.fam.photo.wheeler .co-u{text-shadow:0 0 2px #fff,0 0 4px #fff,0 0 8px #fff,0 0 16px rgba(255,255,255,.9)}
+@media(min-width:600px){
+  /* The top of the tower photo, cropped at the bottom to a wide shape.
+     The first grid row is the sky (the top 47% of the picture, down to the
+     horizon), and the businesses are centred up and down within it.
+     Beskar in the sky left of the tower; Bes Bean and Badger Grain side by
+     side in the open sky to its right. */
+  .fam.photo.wheeler{
+    background-image:var(--wh);background-size:100% auto;background-position:0 0;
+    aspect-ratio:3/2;padding:0 1.5%;
+    display:grid;grid-template-columns:23% 22% 1fr 1fr;grid-template-rows:47% 1fr;
+    align-items:center;gap:0}
+  .fam.photo.wheeler .co{max-width:none;padding:8px 6px}
+  .fam.photo.wheeler .co:nth-child(1){grid-column:4;grid-row:1}
+  .fam.photo.wheeler .co:nth-child(2){grid-column:3;grid-row:1}
+  .fam.photo.wheeler .co:nth-child(3){grid-column:1;grid-row:1}
+  .fam.photo.wheeler .co-logo.wide{max-width:100%;margin:22px 0 16px}
+}
+/* Baldwin row on a phone: zoomed in on the two smaller bins, with
+   Emmert & Sons in the sky above them and Midwest Commodity on the gravel
+   below. */
+.fam.photo.baldwin{background-image:var(--bh)}
+@media(max-width:599px){
+  .fam.photo.baldwin{
+    background-size:222% auto;background-position:93% 0;
+    aspect-ratio:358/530;
+    display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:0;
+    padding:22px 12px 42px}
+  .fam.photo.baldwin .co{flex:none;width:100%;max-width:340px;padding:4px 8px}
+  .fam.photo.baldwin .co-logo{height:48px}
+  .fam.photo.baldwin .co-d{font-size:.8rem;margin-top:4px;line-height:1.35}
+  .fam.photo.baldwin .co-u{font-size:.8rem;margin-top:2px}
+  /* Emmert sits just right of centre in the sky. */
+  .fam.photo.baldwin .co:nth-child(1){transform:translateX(5%)}
+}
+/* Medium windows (a narrow browser window or a tablet): keep the computer
+   layout, with slightly smaller logos and text so it fits. */
+@media(min-width:600px) and (max-width:899px){
+  .fam.photo .co-logo{height:52px}
+  .fam.photo .co-d,.fam.photo .co-u{font-size:.78rem;line-height:1.35}
+  .fam.photo.wheeler .co-logo.wide{margin:12px 0 10px}
+  .fam.photo{column-gap:24px}
+  .fam.photo.baldwin{flex-wrap:nowrap}
+  .fam.photo.baldwin .co{flex:0 1 46%}
+}
+footer{padding:24px 0 34px;font-size:.95rem;color:var(--grey);line-height:1.7}
+footer .links{margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 18px}
+footer a[href^="tel:"]{white-space:nowrap}
+
+@media print{
+  nav,.skip,.call{display:none}
+  body{background:#fff}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;font-weight:500}
+}
+
+/* Masthead photo: the equipment line-up at sunrise behind the masthead, from the
+   top of the page down to the black line. The photo is brightened, and the
+   logo, tagline and menu get a white glow so they read over the clouds. */
+header{background:#8a8a96 url("assets/photo-header-lineup.jpg") center bottom/cover no-repeat}
+header .wrap{padding-bottom:clamp(80px,12vw,150px)}
+/* Computer and tablet: the header keeps the same shape as the photo's
+   lower part at every screen width, so the clouds, the horizon and the
+   equipment stay in the same place behind the logo and menu, and the menu
+   always sits in the sky just above the horizon. */
+@media(min-width:600px){
+  /* The horizon / top of the equipment sits 10.1% of the screen width up
+     from the bottom of the photo. The menu sits a gap of 1.55vw above it,
+     and the same gap is left above the logo, so the clouds above the logo
+     are trimmed to match. (The logo file has about 4px of clear space at
+     its top, which is taken off the padding.) */
+  header{background-size:100% auto}
+  header .wrap{width:100%;padding-top:max(0px,calc(1.55vw - 4px));padding-bottom:11.4vw}
+}
+header .logo .mark{filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 6px #fff) drop-shadow(0 0 16px rgba(255,255,255,.9))}
+header .tag,header .tag .town{color:var(--ink);text-shadow:0 0 3px #fff,0 0 6px #fff,0 0 12px #fff,0 0 22px rgba(255,255,255,.9)}
+header nav a{text-shadow:0 0 3px #fff,0 0 6px #fff,0 0 12px #fff,0 0 22px rgba(255,255,255,.9)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Midwest Ag Supply",
+ "description":"Crop protection products and seed: seed, herbicides, fungicides, insecticides, seed treatments, adjuvants and fertilizer.",
+ "telephone":"+1-715-377-3203","email":"info@midwestagsupply.com","url":"https://www.midwestagsupply.com/",
+ "address":{"@type":"PostalAddress","streetAddress":"1881 140th Ave","addressLocality":"Baldwin","addressRegion":"WI","postalCode":"54002","addressCountry":"US"}}
+</script>
 </head>
 <body>
-  <p>Please visit us at <a href="https://www.midwestcommodity.com/">www.midwestcommodity.com</a>.</p>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap">
+    <h1 class="logo"><img class="mark" src="assets/logo-midwestagsupply.png" width="258" height="94" alt="Midwest Ag Supply"></h1>
+    <p class="tag">Crop protection and seed for area growers
+      <span class="town">Baldwin, Wisconsin</span></p>
+    <nav aria-label="On this page">
+      <a href="#carry">What we carry</a>
+      <a href="#about">About us</a>
+      <a href="#contact">Contact</a>
+      <a href="#family">Our other businesses</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="top">
+    <div class="wrap">
+      <a class="call" href="tel:+17153773203">Call Jim for products and pricing <span class="nb">(715) 377-3203</span></a>
+      <p class="alt">Or call the office at <a href="tel:+17152465573">(715) 246-5573</a>, or email <a href="mailto:info@midwestagsupply.com">info@midwestagsupply.com</a></p>
+    </div>
+  </div>
+
+  <section id="carry">
+    <div class="wrap">
+      <h2>What we carry</h2>
+      <p class="intro">Crop protection, seed and crop inputs for the season ahead.</p>
+      <div class="board">
+        <div class="item"><h3>Herbicides</h3><p>Pre-emerge and post-emerge weed control.</p></div>
+        <div class="item"><h3>Fungicides</h3><p>Protection against leaf, stalk and ear diseases.</p></div>
+        <div class="item"><h3>Insecticides</h3><p>Control of above-ground and below-ground insect pests.</p></div>
+        <div class="item"><h3>Seed</h3><p>Seed for the crops you grow. Call about varieties and availability.</p></div>
+        <div class="item"><h3>Seed treatments</h3><p>Early-season protection applied to seed before planting.</p></div>
+        <div class="item"><h3>Adjuvants</h3><p>Surfactants, crop oils and water conditioners that help products work.</p></div>
+        <div class="item"><h3>Fertilizer</h3><p>Nutrients to go with your crop plan.</p></div>
+      </div>
+      <p class="boardnote">Call Jim at <a href="tel:+17153773203" class="nb">(715) 377-3203</a> for current products, pricing and availability.</p>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About us</h2>
+      <p>Midwest Ag Supply sells crop protection products and seed to growers in the Baldwin, WI area. We are part of a family of agricultural businesses that grew out of <strong>Emmert &amp; Sons</strong>, the family farm behind all of them.</p>
+      <p>We share our location at 1881 140th Ave with Emmert &amp; Sons and <a href="https://www.midwestcommodity.com/">Midwest Commodity</a>, so growers can take care of crop inputs and grain in one stop.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div class="cgrid">
+        <div class="ways">
+          <a class="way primary" href="tel:+17153773203"><span class="way-t">Call Jim, main contact</span><span class="way-s">(715) 377-3203</span></a>
+          <a class="way" href="tel:+17152465573"><span class="way-t">Call the office</span><span class="way-s">(715) 246-5573</span></a>
+          <a class="way" href="mailto:info@midwestagsupply.com"><span class="way-t">Email us</span><span class="way-s">info@midwestagsupply.com</span></a>
+          <a class="way" href="https://www.google.com/maps/dir/?api=1&amp;destination=1881+140th+Ave+Baldwin+WI+54002" target="_blank" rel="noopener"><span class="way-t">Get directions</span><span class="way-s">Opens Google Maps</span></a>
+        </div>
+        <div class="cblock">
+          <h3 class="cbh">Our location</h3>
+          <p class="addr">Midwest Ag Supply<br>1881 140th Ave<br>Baldwin, WI <span class="nb">54002</span></p>
+          <h3 class="cbh deliv-h">Deliveries</h3>
+          <p class="deliv"><strong>Chemicals:</strong> south side of the road</p>
+          <p class="deliv"><strong>Parts and seed:</strong> north side of the road</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="family">
+    <div class="wrap">
+      <h2>Our other businesses</h2>
+      <p class="intro">Midwest Ag Supply is one of several family businesses serving area growers.</p>
+      <div class="loc">
+        <h3 class="loc-h">Baldwin, Wisconsin</h3>
+        <div class="fam photo baldwin" style="--bh:url(assets/photo-baldwin.jpg)">
+          <div class="co">
+            <img class="co-logo" src="assets/logo-emmert.png" width="255" height="98" alt="Emmert and Sons">
+            <span class="co-d">The family farm behind all of our businesses.</span>
+          </div>
+          <a class="co" href="https://www.midwestcommodity.com/">
+            <img class="co-logo" src="assets/logo-midwestcommodity.png" width="265" height="130" alt="Midwest Commodity Service Inc.">
+            <span class="co-d">Corn grain elevator. Daily grain bids and drying schedules.</span>
+            <span class="co-u">midwestcommodity.com</span>
+          </a>
+        </div>
+      </div>
+      <div class="loc">
+        <h3 class="loc-h">Wheeler, Wisconsin</h3>
+        <div class="fam photo wheeler" style="--wh:url(assets/photo-wheeler.jpg)">
+          <a class="co" href="https://www.badgergrain.com/">
+            <img class="co-logo" src="assets/logo-badgergrain.png" width="185" height="102" alt="Badger Grain Supply LLC">
+            <span class="co-d">Corn grain elevator. Daily grain bids and drying schedules.</span>
+            <span class="co-u">badgergrain.com</span>
+          </a>
+          <a class="co" href="https://www.besbean.com/">
+            <img class="co-logo" src="assets/logo-besbean.png" width="230" height="106" alt="Bes Bean Company Inc.">
+            <span class="co-d">Cleans kidney and black beans for canners and packagers.</span>
+            <span class="co-u">besbean.com</span>
+          </a>
+          <div class="co">
+            <img class="co-logo wide" src="assets/logo-beskar.png" width="509" height="49" alt="Beskar Partners">
+            <span class="co-d">Family farm supplying beans to Bes Bean.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Midwest Ag Supply, <span class="nb">1881 140th Ave</span>, <span class="nb">Baldwin, WI 54002</span>
+    <div class="links">
+      <a href="https://www.midwestcommodity.com/">Midwest Commodity</a>
+      <a href="https://www.badgergrain.com/">Badger Grain Supply</a>
+      <a href="https://www.besbean.com/">Bes Bean</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
